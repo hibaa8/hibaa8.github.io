@@ -56,6 +56,7 @@ function SemesterPlanner() {
         <p>Builds schedules around degree requirements, completed courses, interests, and availability. A deterministic validator checks each proposal before the planner ranks alternatives. Students can also build a schedule one class at a time and ask follow-up questions.</p>
         <div className="project-links">
           <Link href="https://semester-long-planner.vercel.app">Open the planner</Link>
+          <Link href="https://youtu.be/SG8GNrxRX8s">Watch demo video</Link>
           <Link href="https://github.com/hibaa8/semester-long-planner">Project repository</Link>
         </div>
       </div>
